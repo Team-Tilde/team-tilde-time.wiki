@@ -11,3 +11,4 @@ Iteration 4
 - create and populate contact, institute, semester ans related tables
 - Dashboard
 - Fix the arrows in weekly and monthly view
+- Color code the deletion of events
