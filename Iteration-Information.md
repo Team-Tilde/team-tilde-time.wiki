@@ -10,3 +10,4 @@ Iteration 4
 - cosmetic changes to when listing event notes
 - create and populate contact, institute, semester ans related tables
 - Dashboard
+- Fix the arrows in weekly and monthly view
