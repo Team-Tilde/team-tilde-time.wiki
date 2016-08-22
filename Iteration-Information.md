@@ -9,5 +9,4 @@ Iteration 4
 - add filtering to task
 - cosmetic changes to when listing event notes
 - create and populate contact, institute, semester ans related tables
-
-
+- Dashboard
